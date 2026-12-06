@@ -1,0 +1,20 @@
+{
+    "project": "Petroleum Machine Learning",
+    "dataset_records": 500,
+    "oil_prediction": {
+        "MAE": 62.44076039219064,
+        "RMSE": 86.62068149016783,
+        "R2": 0.9148957076156369
+    },
+    "drilling_failure": {
+        "accuracy": 0.95
+    },
+    "well_clustering": {
+        "number_of_clusters": 3,
+        "cluster_records": {
+            "0": 202,
+            "1": 176,
+            "2": 122
+        }
+    }
+}
