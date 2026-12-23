@@ -76,5 +76,11 @@ petroleum-machine-learning/
 ├── tests/
 ├── main.py
 ├── requirements.txt
+├── USER_MANUAL.md
 ├── README.md
 └── LICENSE
+```
+
+## User Manual
+
+For complete installation, operation, model usage, troubleshooting, and verification instructions, see [`USER_MANUAL.md`](USER_MANUAL.md).
